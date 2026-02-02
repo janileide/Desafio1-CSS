@@ -1,0 +1,145 @@
+* {
+    font-family: 'Poppins', sans-serif;
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+
+header {
+    margin: 35px 0px 80px 60px;
+}
+
+.link-header {
+    margin-right: 40px;
+    text-decoration: none;
+    /*Remove o sublinhado padrão dos links.*/
+    color: #17233D;
+    /*Define a cor do texto. Pode ser especificado em nomes de cores, valores hexadecimais, rgb, etc.*/
+    
+    font-size: 16px;
+    /*Define o tamanho da fonte. Pode ser especificado em unidades como pixels, em, rem, porcentagem, etc.*/
+    font-weight: 500;
+    /*Define a espessura da fonte, como normal, bold ou um valor numérico.*/
+    line-height: 29px; /**Define a altura da linha, que é a distância entre as linhas de texto. Pode ser especificado em unidades como pixels, em, rem, porcentagem, etc.*/
+    cursor: pointer;/*maozinha ao passar o mouse*/
+}
+
+.button-header {
+    background-color: #6FBF44;
+    border-width: 1px; /*Define a largura da borda. Pode ser especificado em pixels, em, rem, etc.*/
+    border: 1px solid #4CB538; /*Define a cor e o estilo da borda. Pode ser sólido, tracejado, pontilhado, etc.*/
+    border-radius: 6px; /*Define o raio das bordas arredondadas. Pode ser especificado em pixels, em, rem, etc.*/
+    height: 44px; /*Define a altura do botão. Pode ser especificado em pixels, em, rem, etc.*/
+    width: 124px; /*Define a largura do botão. Pode ser especificado em pixels, em, rem, etc.*/
+    
+    color: #FFFFFF;
+    cursor: pointer; /*maozinha ao passar o mouse*/
+    font-size: 16px;
+    font-weight: 700;
+    line-height: 20px; /*Define a altura da linha, que é a distância entre as linhas de texto. Pode ser especificado em unidades como pixels, em, rem, porcentagem, etc.*/
+    padding: 10px 20px; /*Define o espaçamento interno do botão. O primeiro valor é para o eixo vertical (topo e base) e o segundo valor é para o eixo horizontal (esquerda e direita). Pode ser especificado em pixels, em, rem, etc.*/
+}
+
+
+
+.logo-main {
+    margin-left: 90px;
+    margin-right: 40px;
+    display: inline-block;
+    width: 500px;
+    
+}
+
+section {
+    display: inline-block;
+    margin-top: 25px;
+    margin-bottom: 40px;
+    margin-left: 40px;
+}
+
+h1 {
+    font-size: 48px;/*Define o tamanho da fonte. Pode ser especificado em unidades como pixels, em, rem, porcentagem, etc.*/
+    font-weight: 582;/*Define a espessura da fonte, como normal, bold ou um valor numérico.*/
+    line-height: 64px;  /*Define a altura da linha, que é a distância entre as linhas de texto. Pode ser especificado em unidades como pixels, em, rem, porcentagem, etc.*/
+    color: #161A49;
+    height: 100px;   
+
+}
+
+p {
+    margin-top: 24px;
+    margin-bottom: 20px;
+    font-size: 18px;
+    font-weight: 400;
+    line-height: 32px;
+    color: #5A5A89;
+    width: 445px;
+    height: 200px;
+}
+
+.link-main {
+    text-decoration: none; /*Remove o sublinhado padrão dos links.*/  
+    margin-left: 20px;
+    color: #6FBF44;
+    /*Define a cor do texto. Pode ser especificado em nomes de cores, valores hexadecimais, rgb, etc.*/
+    cursor: pointer; /*maozinha ao passar o mouse*/
+    font-size: 20px;/*Define o tamanho da fonte. Pode ser especificado em unidades como pixels, em, rem, porcentagem, etc.*/
+    font-weight: 700; /*Define a espessura da fonte, como normal, bold ou um valor numérico.*/
+    line-height: 27px; /*Define a altura da linha, que é a distância entre as linhas de texto. Pode ser especificado em unidades como pixels, em, rem, porcentagem, etc.*/    
+}
+
+@media (max-width: 700px) {
+    header {
+        margin: 20px;
+        text-align: center;
+    }
+
+    a{
+        display: none;
+    }
+
+    .button-header{
+        margin-left: 60%;
+    }   
+
+    main{
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        
+    }
+
+    section {
+        width: 100%;
+        display: block;
+        padding: 40 20px;
+        text-align: center;
+        order:1;
+    }
+
+    h1 {
+        font-size: 40px;
+        line-height: 42px;
+        height: auto;
+    }
+
+    p {
+        width: 70%;
+        height: auto;
+        margin: 20px auto;
+    }
+
+    .link-main{
+        display: inline;
+        text-align: center;
+    }
+    .logo-main {
+        width: 70%;
+        display: flex;
+        order: 2;
+        margin: 20px 0;
+    }
+
+
+}
